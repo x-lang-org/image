@@ -67,7 +67,7 @@ GLOBL inverseFFFF<>(SB), (NOPTR+RODATA), $16
 //	xmm8	scatterAndMulBy0x101
 //	xmm9	fxAlmost65536
 //	xmm10	inverseFFFF
-TEXT ·fixedAccumulateOpOverSIMD(SB), NOSPLIT, $0-48
+TEXT ·fixed_accumulate_op_over_simd(SB), NOSPLIT, $0-48
 
 	MOVQ dst_base+0(FP), DI
 	MOVQ dst_len+8(FP), BX
@@ -261,7 +261,7 @@ fxAccOpOverEnd:
 //	xmm8	-
 //	xmm9	-
 //	xmm10	-
-TEXT ·fixedAccumulateOpSrcSIMD(SB), NOSPLIT, $0-48
+TEXT ·fixed_accumulate_op_src_simd(SB), NOSPLIT, $0-48
 
 	MOVQ dst_base+0(FP), DI
 	MOVQ dst_len+8(FP), BX
@@ -398,7 +398,7 @@ fxAccOpSrcEnd:
 //	xmm8	-
 //	xmm9	-
 //	xmm10	-
-TEXT ·fixedAccumulateMaskSIMD(SB), NOSPLIT, $0-24
+TEXT ·fixed_accumulate_mask_simd(SB), NOSPLIT, $0-24
 
 	MOVQ buf_base+0(FP), DI
 	MOVQ buf_len+8(FP), BX
@@ -524,7 +524,7 @@ fxAccMaskEnd:
 //	xmm8	scatterAndMulBy0x101
 //	xmm9	fxAlmost65536
 //	xmm10	inverseFFFF
-TEXT ·floatingAccumulateOpOverSIMD(SB), NOSPLIT, $8-48
+TEXT ·floating_accumulate_op_over_simd(SB), NOSPLIT, $8-48
 
 	MOVQ dst_base+0(FP), DI
 	MOVQ dst_len+8(FP), BX
@@ -735,7 +735,7 @@ flAccOpOverEnd:
 //	xmm8	-
 //	xmm9	-
 //	xmm10	-
-TEXT ·floatingAccumulateOpSrcSIMD(SB), NOSPLIT, $8-48
+TEXT ·floating_accumulate_op_src_simd(SB), NOSPLIT, $8-48
 
 	MOVQ dst_base+0(FP), DI
 	MOVQ dst_len+8(FP), BX
@@ -889,7 +889,7 @@ flAccOpSrcEnd:
 //	xmm8	-
 //	xmm9	-
 //	xmm10	-
-TEXT ·floatingAccumulateMaskSIMD(SB), NOSPLIT, $8-48
+TEXT ·floating_accumulate_mask_simd(SB), NOSPLIT, $8-48
 
 	MOVQ dst_base+0(FP), DI
 	MOVQ dst_len+8(FP), BX
